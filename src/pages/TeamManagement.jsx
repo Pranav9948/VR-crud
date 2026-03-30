@@ -693,7 +693,7 @@ const TeamManagement = () => {
             </div>
 
             {/* Address and Reason */}
-            <div className="row">
+            <div className="row no-wrap">
               <div className="col-12 col-md-6">
                 <FormInput
                   type="textarea"
